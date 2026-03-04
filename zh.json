@@ -1,0 +1,26 @@
+{
+  "common": {
+    "welcome": "欢迎来到 LENGU",
+    "login": "登录",
+    "logout": "注销",
+    "save": "保存",
+    "cancel": "取消",
+    "delete": "删除",
+    "edit": "编辑",
+    "add_note": "添加笔记",
+    "no_notes": "未发现笔记",
+    "search": "搜索笔记..."
+  },
+  "auth": {
+    "username": "用户名",
+    "password": "密码",
+    "login_button": "登录",
+    "error_invalid": "无效的凭据"
+  },
+  "notes": {
+    "title": "标题",
+    "content": "内容",
+    "created_at": "创建于",
+    "updated_at": "更新于"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "common": {
+    "welcome": "Welcome to LENGU",
+    "login": "Login",
+    "logout": "Logout",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add_note": "Add Note",
+    "no_notes": "No notes found",
+    "search": "Search notes..."
+  },
+  "auth": {
+    "username": "Username",
+    "password": "Password",
+    "login_button": "Sign In",
+    "error_invalid": "Invalid credentials"
+  },
+  "notes": {
+    "title": "Title",
+    "content": "Content",
+    "created_at": "Created at",
+    "updated_at": "Updated at"
+  }
+}

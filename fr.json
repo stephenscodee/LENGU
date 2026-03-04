@@ -1,0 +1,26 @@
+{
+  "common": {
+    "welcome": "Bienvenue sur LENGU",
+    "login": "Connexion",
+    "logout": "Déconnexion",
+    "save": "Sauvegarder",
+    "cancel": "Annuler",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "add_note": "Ajouter une note",
+    "no_notes": "Aucune note trouvée",
+    "search": "Rechercher des notes..."
+  },
+  "auth": {
+    "username": "Nom d'utilisateur",
+    "password": "Mot de passe",
+    "login_button": "Se connecter",
+    "error_invalid": "Identifiants invalides"
+  },
+  "notes": {
+    "title": "Titre",
+    "content": "Contenu",
+    "created_at": "Créé le",
+    "updated_at": "Mis à jour le"
+  }
+}
